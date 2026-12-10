@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Create a human-readable receipt for agent deployment, authorities, and endpoints.
+Turn `key: value` lines about an AI agent deployment (endpoint, authorities, capabilities) into a hashed JSON receipt and show how it sizes against the 4,096-byte Solana transaction v1 limit. It records what you type; it verifies nothing.
 
 ## User flow
 
